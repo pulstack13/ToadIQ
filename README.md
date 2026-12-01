@@ -46,4 +46,4 @@ The MSI is written to `artifacts/installer`. It installs ToadIQ for the current 
 
 ## Get the Windows installer from GitHub Actions
 
-After a push or pull request build finishes, open the workflow run under **Actions** and download the `ToadIQ-Installer-win-x64` artifact. Open `ToadIQ-Setup-1.0.0-win-x64.msi` to install ToadIQ for your Windows user. It does not need administrator permission or a separate .NET installation.
+After a push or pull request build finishes, open the workflow run under Actions and download the `ToadIQ-Installer-win-x64` artifact. Open `ToadIQ-Setup-1.0.0-win-x64.msi` to install ToadIQ for your Windows user. It does not need administrator permission or a separate .NET installation.
